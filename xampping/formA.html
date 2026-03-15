@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reflect Form to Div</title>
+
+    <script>
+        function reflectData() {
+            document.getElementById("show_name").innerText =
+                document.getElementById("name").value;
+
+            document.getElementById("show_email").innerText =
+                document.getElementById("email").value;
+        }
+    </script>
+</head>
+<body>
+
+<h3>Form</h3>
+<form>
+    Name: <input type="text" id="name" onkeyup="reflectData()"><br><br>
+    Email: <input type="email" id="email" onkeyup="reflectData()"><br>
+</form>
+
+<hr>
+
+<h3>Reflected Output</h3>
+<div>
+    <strong>Name:</strong> <span id="show_name"></span><br>
+    <strong>Email:</strong> <span id="show_email"></span>
+</div>
+
+</body>
+</html>

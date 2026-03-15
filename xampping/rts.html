@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>real.time.stealth</title>
+    <style>
+        body {width: 100%;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px;
+            height: 80px;
+            border-top-right-radius: 20px;
+            border-top-left-radius: 20px;
+        }
+    #logo{height: 60px;
+          width: 60px;
+          border-radius: 50%;
+          border: solid;
+          border-color: rgb(255, 255, 255);
+    }
+
+    #companyname{color: rgb(0, 166, 243);
+       font-size: 28px;
+       font-weight: 600;
+       margin-left:  70px;
+        margin-top:  -60px;
+        font-family: 'Times New Roman', Times, serif;
+        
+     
+    }
+
+    #slgn{
+        border-radius: 5px;
+        height: 30px;
+        width: 40px;
+      
+    }
+    
+
+     #mobile{height: 50px;
+             width: 35px ;
+             border-radius: 2px;
+             
+             
+
+     }
+
+          #tablet{height: 50px;
+             width: 65px ;
+             border-radius: 2px;
+             
+             
+
+     }
+
+          #laptop{height: 50px;
+             width: 50px ;
+             border-radius: 2px;
+             
+             
+
+     }
+
+          #desktop{height: 50px;
+             width: 50px ;
+             border-radius: 2px;
+             
+             
+
+     }
+
+             #navbar{  display: grid;
+              grid-auto-flow: column;
+             align-items: center;
+           
+            height: auto;
+            width: 100%;
+            
+            text-align: center;
+            background-color: rgba(10, 51, 141, 0.356);
+
+
+        }
+
+        button{border: solid;
+            border-color: rgba(0, 68, 36, 0.678);
+            border-left-color:rgba(99, 194, 4, 0.719);
+            border-width: 2px;
+           
+            
+
+
+
+            padding:15px 20px;
+            font-size: 18px;
+            font-weight: 600;
+            color: rgb(1, 9, 17);
+            background-color: rgba(0, 68, 36, 0.678);
+            
+        }
+
+        button:hover{cursor: pointer;
+            background-color: rgba(107, 207, 8, 0.719);
+            color: #f4f4f4;
+            transition: ease-in;
+            transition-duration: 0.2s;
+            scale: 1.02;
+            text-align: center;
+            
+
+        }
+  
+
+   
+        main {
+            
+            height: 3000px;
+            background-color: white;
+            margin: 0%;
+        }
+
+        #introduction{height: 500px;
+                      width: 100%;
+                      background-image: url(tech\ core.jpg);
+
+        }
+
+        #companydesc{
+            height: 200px;
+            width: 400px;
+            border: none;
+            box-shadow: 3px 3px 5px rgba(253, 0, 0, 0.9);
+            color: rgb(255, 255, 255);
+            border-radius: 25px;
+            border-width: 1px;
+            background-color: rgba(180, 180, 180, 0.5);
+            position: relative;
+            top: 10px;
+            left: 10px;
+            padding: 5px;
+           
+        }
+       
+        #leftcont{height: 435px;
+            width: 860px;
+            border: none;
+            color: rgb(255, 255, 255);
+            border-radius: 25px;
+            border-width: 1px;
+            background-color: rgba(6, 7, 56, 0.7);
+            border-color: #004aeb5b;
+            position: relative;
+            top: -200px;
+            left: 450px;
+            padding: 5px;
+            margin-top: -255px;
+        }
+          
+     #apiimg{
+        border: none;
+        border-radius: 25px;
+        margin-top: 30px;
+        margin-left: 15px;
+        background-image: url(tech4.jpg);
+         height: 220px;
+        width: 400px; 
+        
+     }
+
+#icon{
+    margin-left: 290px;
+    margin-top: 15px;
+    border: none;
+     border-radius: 50%;
+}
+
+#icon:hover{
+    scale: 1.2;
+}
+        
+        .a{border: none;
+            border-radius: 20px;
+            
+        }
+
+
+       
+
+            #part1{
+                
+                
+                height: 600px;
+                width: 100%;
+                background-image: url(tech4.jpg);
+                margin: 0%;
+                background-size: cover;
+                margin-top: -160px;
+            }
+        
+        #cover{width: 100%;
+            height: 600px;
+            background: linear-gradient(to left,rgba(255, 255, 255, 0.3), rgba(53, 53, 216, 0.582)  );
+            border-radius: 8px;
+
+
+        }
+        #task{
+            height: 200px;
+            width: 400px;
+            background-color: rgba(0, 80, 0, 0.925);
+            border-radius: 15px;
+            position: relative;
+            top: 10px;
+            left: 10px;
+            color: rgb(255, 255, 255);
+            box-shadow: 0px, 10px, 10px rgba(0, 68, 36);
+            z-index: 2;
+        }
+
+        #jaba{
+            background-image: url(tech2.jpg);
+            background-size: cover;
+            height: 600px;
+            width: 930px;
+            border-radius: 5px;
+            margin-top: -590px;
+            margin-left: 420px;
+            background-repeat: no-repeat;
+             image-rendering: high-quality;
+        }
+        #layer{
+            height: 600px;
+            width: 930px;
+            background-color: #01083169;
+        }
+        #rts{
+            height: 370px;
+            width: 400px;
+            background-color: #030231a2;
+            border-radius: 15px;
+            margin-left: 10px;
+            margin-top: 20px;
+        }
+
+        #stepwrapper{
+            height: 550px;
+            width: 200px;
+            background-color: rgba(0, 0, 255, 0.075);
+            border: solid;
+            border-width: 1px;
+            border-radius: 15px;
+            border-color: rgba(0, 0, 255, 0.479);
+            box-shadow: 3px 3px 5px rgba(252, 252, 252, 0.479);
+            position: relative;
+            top: 15px;
+            left: 20px;
+            z-index: 5;
+           
+        }
+
+        #steps{
+            height: 70px;
+            width: 110px;
+            
+            border: solid;
+            border-width: 1px;
+           background: linear-gradient(to right, rgba(2, 121, 12, 0.24),rgba(0, 0, 255, 0.384));
+            border-radius: 50%;
+            text-align: center;
+            align-content: center;
+            color: #f4f4f4;
+            line-height: 8px;
+            position: relative;
+            left: 40px;
+            top: 10px;
+            box-shadow: 3px 3px 5px rgba(252, 252, 252, 0.479);
+            
+
+            
+        }
+
+        #stepdesc{
+            height: 550px;
+            width: 80px;
+            background-color: rgba(190, 190, 250, 0);
+            border: solid;
+            border-width: 1px;
+            border-radius: 15px;
+            border-color: rgba(255, 255, 255, 0.671);
+            padding: 2px;
+            position: relative;
+            top: -535px;
+            left: 300px;
+            
+        }
+
+        #stpdesc{  height: 550px;
+            width: 480px;
+            background-color: rgba(190, 190, 250, 0);
+            border: solid;
+            border-width: 1px;
+            border-radius: 15px;
+            border-color: rgba(255, 255, 255, 0.671);
+            box-shadow: 3px 3px 5px rgba(252, 252, 252, 0.479);
+            padding: 2px;
+            position: relative;
+            top: -515px;
+            left: 110px;
+            
+
+        }
+
+
+        #pcontolloverlay{height: 1200px;
+            width: 100%;
+            background-color: #070424af;
+            backdrop-filter: blur(4px);
+            margin-top: -1090px;
+            display: none;
+            position: relative;
+            z-index: 9999;
+            scale: 1;
+            
+
+        }
+          #pcontrol{height: 550px;
+            position: relative;
+            z-index: 999999;
+            width: 900px;
+            
+            background-size: cover;
+            margin-top: +300px;
+            margin-left: 230px;
+            border-radius: 25px;
+            scale: 1.2;
+
+        }
+
+        #player{
+            height: 550px;
+            width: 900px;
+            background-color: #43438a2c;
+            margin-top: -555px;
+            margin-left: 230px;
+            border-radius: 25px;   
+            position: relative;
+            z-index: 99999999; 
+            scale: 1.2;                    
+        }
+        #intaccess{
+            height: 510px;
+            width: 265px;
+            border: solid;
+            border-width: 1px;
+            border-color: #ffffff98;
+            background-color: rgba(0, 5, 90, 0.281);
+            border-radius: 15px;
+            position: relative;
+            left: 20px;
+            top: 20px;
+            
+        }
+
+        #intbtn{ background-color: #0f16707e;
+            cursor: pointer;
+            scale: 1.1;
+            
+                 
+
+        }
+        #intbtn:hover{background-color: #00ac17b4;
+            border: none;
+            scale: 1.3;
+            
+
+        }
+
+
+
+        #intbtn{ background-color: #0f16707e;
+            cursor: pointer;
+            scale: 1.1;
+            
+                 
+
+        }
+        #intbtn:hover{background-color: #00ac17b4;
+            border: none;
+            scale: 1.3;
+            
+
+        }
+        
+
+        #syncchild{
+            height: 510px;
+            width: 265px;
+            border: solid;
+            border-width: 1px;
+            border-color: #ffffff;
+            background-color: rgba(0, 5, 90, 0.281);
+            border-radius: 15px;
+            position: relative;
+            left: 275px;
+            top: -1005px;
+            
+        }
+        
+        #syncbtn{background-color: #0f16707e;
+            cursor: pointer;
+           scale: 0.9;
+        }
+        #syncbtn:hover{background-color: #00ac17b4;
+            border: none;
+            scale: 1.05;
+            
+
+        }
+        
+        #locatechild{
+            height: 510px;
+            width: 265px;
+            border: solid;
+            border-width: 1px;
+            border-color: #ffffff;
+            background-color: rgba(0, 5, 90, 0.281);
+            border-radius: 15px;
+            position: relative;
+            left: 570px;
+            top: -2008px;
+            
+        }
+
+
+      #lctchldbtn{background-color: #0f16707e;
+            cursor: pointer;
+           scale: 0.9;
+
+           }
+
+
+    #lctchldbtn:hover{background-color: #00ac17b4;
+            border: none;
+            scale: 1.05;
+
+           }
+        
+        #gprs{
+            height: 75px;
+            width: 220px;
+            border: none;
+            border-radius: 16px;
+            background-color: #04033a;
+            position: relative;
+            left: 10px;
+            top: -20px;
+        }
+        #gpr{
+            height: 19px;
+            width: 45px;
+            border: none;
+            border-radius: 8px;
+            background-color: #ffffff;
+            position: relative;
+            left: 125px;
+            top: -48px;
+            
+        }  
+        
+  #r{height: 16px;
+     width: 21px;
+     border: none;
+     background-color: rgb(153, 153, 153);
+     border-bottom-left-radius: 8px;
+     border-top-left-radius: 8px;
+     margin-top: -14.5px;
+     margin-left: 1px;
+  }
+
+    #l{height: 16px;
+     width: 21px;
+     border: none;
+     background-color: rgb(255, 255, 255);
+     border-bottom-right-radius: 8px;
+     border-top-right-radius: 8px;
+     position: relative;
+     left: 22px;
+     top: 1.5px;
+  }
+
+  #ron{height: 15.4px;
+     width: 21px;
+     border: none;
+     background-color: rgb(255, 255, 255);
+     border-bottom-left-radius: 8px;
+     border-top-left-radius: 8px;
+
+  }
+
+    #lon{height: 16.1px;
+     width: 21px;
+     border: none;
+     background-color: rgb(75, 71, 71);
+     border-bottom-right-radius: 8px;
+     border-top-right-radius: 8px;
+     position: relative;
+     left: 21px;
+     top: 16px;
+  }  
+
+  #gpof{
+    display: block;
+    cursor: pointer;
+  }
+
+  #gpon{
+    display: none;
+    position: relative;
+    top: -14px;
+    left: 1px;
+    cursor: pointer;
+    
+  }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    #pcwelcome{height: 160px;
+               width: 700px;
+               box-shadow: 2px 2px 2px rgb(212, 86, 2);
+               background: linear-gradient(to left,rgb(212, 86, 2),rgb(1, 150, 150));
+               border: none;
+               border-radius: 18px;
+               display: none; 
+               position: relative;
+             
+               left: 260px;
+               top:-180px;
+               z-index: 99999;
+
+        
+  }
+  #welcomelogo{height: 80px;
+          width: 80px;
+          border-radius: 30%;
+          border: solid;
+          border-color: rgb(255, 255, 255);
+          position: relative;
+          left: 8px;
+          top: 7px;
+          
+  }
+ #pcbtns{
+  position: relative;
+  top: -40px;
+  width: 348.5px;
+  
+ }
+
+    #pcbtnback{height: 35px;
+          
+          border: none;
+          margin-top: -50px;
+          cursor: pointer;
+          border-top-right-radius: 0%;
+          border-bottom-left-radius: 18px ;
+          background-color:rgb(62, 71, 196);
+          color: #ffffff;
+          font-size: 15px;
+
+  }
+
+
+
+    #pcbtncontinue{height: 35px;
+          width: 348.5px;
+          border: none;
+         position: relative;
+         top: -55px;
+          left: 100.5px;
+          cursor: pointer;
+          border-top-right-radius: 0;
+          border-bottom-right-radius: 18px ;
+          background-color:rgb(62, 71, 196);
+          margin-left: 251px;
+          color: #ffffff;
+          
+
+
+  }
+  #pcbtnback:hover{background-color: rgb(180, 184, 240);
+                    font-size: 25px;
+                   color: rgb(30, 26, 238);
+                   
+
+  }
+  #pcbtncontinue:hover{background-color: rgb(180, 184, 240);
+                       font-size: 25px;
+                       color: rgb(30, 26, 238);
+                      
+  } 
+  
+ #authstep{height:1800px ;
+            width: 100%;
+            background-color: rgba(151, 149, 149, 0.611);
+            position: relative;
+            top: -1090px;
+            z-index: 9999999999;
+            display: block;
+
+          }
+
+   #authbg{height: 600px;
+          width: 1000px;
+          background-image: url(parent\ auth.jpg);
+          border-radius: 24px;
+          background-repeat: no-repeat;
+          background-size: cover;
+          position: relative;
+          display:block ;
+          left: 170px;
+          top: 350px;
+  }
+
+#vldlogo{height: 80px;
+           width: 90px;
+           position: relative;
+           top: 5px;
+           left: 300px;
+           border-radius: 16px;
+        }  
+
+  #paro{ height: 490px;
+         width: 550px;
+         border-radius: 25px;
+         background-color: rgba(41, 44, 201, 0.274);
+         position: relative;
+        
+         left: 10px;
+         border: solid;
+         border-width: 1px;
+         border-color: rgba(205, 201, 255, 0.521);
+
+  }
+
+  #uploadpssprtphto{height: 84px;
+                    width: 450px;
+                    border: solid;
+                    border-radius: 10px;
+                    border-width: 1px;
+                    border-color: rgb(255, 255, 255);
+                    background-color: rgba(199, 199, 199, 0.959);
+                    position: relative;
+                    top: 25px;
+                    left: 50px;
+
+  }
+  
+
+      #fileInput {
+      position: absolute;
+      left: -300px;
+      top: 53px;
+      color:rgb(18, 2, 245);
+      
+      
+      
+    }
+
+      #cvr {
+      position: absolute;
+      left: -302px;
+      top: 52px;
+      border: none;
+      background-color: rgb(199, 199, 199);
+      height: 23px;
+      width: 90px;
+    } 
+    
+
+  #pcvalidatepos{
+    position: relative;
+    
+  }  
+  #intaccessvldt{color: #ffffff;
+                  height: 20px;
+                  width: 230px;
+                  border-radius: 10px;
+                  border: none;
+                  padding: 1px;
+                  align-content: center;
+                  background-color: #00c510;
+                 text-align: center;
+                  position: relative;
+                  top: -30px;
+                  left: -250px;
+
+}
+
+#intaccessvldt:hover{ scale: 1.1;
+    font-weight: 600;
+     box-shadow: 0px 0px 4px rgb(255, 255, 255);
+     background-color: #01dd13;
+}
+
+    #prtyA{height: 490px;
+         width: 380px;
+         border-radius: 25px;
+         background-color: rgba(41, 44, 201, 0.274);
+         position: relative;
+         top:  -155px;
+         left: 765px;
+         border: solid;
+         border-width: 1px;
+         border-color: rgba(205, 201, 255, 0.521);
+
+  }
+#Show_fldname{height: 15px;
+              width: 220px;
+              border: solid;
+              border-color: #00c510;
+              border-width: 1px;
+              color: #555555;
+              text-align: center;
+              align-content: center;
+              padding: 1px;
+              font-size: 17px;
+              position: relative;
+              left: 80px;
+              top: -20px;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+
+    <header>
+       
+      <img src="logo/logo5.JPG" id="logo">
+      <h3 id="companyname">Real Time Stealth</h3>
+      <div style="margin-left: 70px; margin-top: -20px; color: darkorange;font-weight: 400; font-size: 15px;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; font-style: italic;">
+     <pre><b style="color: chartreuse;">R</b>.<b style="color: rgb(4, 153, 212);">T</b>.<b style="color: orangered;">S</b></pre>
+        </div>
+        
+        <div style="margin-top: -30px;margin-left:540px ;"><img src="api.jpg"  id="slgn" ></div>
+        <h5 style="margin-left: 585px; font-size: 16px; margin-top: -30px;" ><i style="font-size: 18px;">rts</i>:Stealth beyond site.</h5>
+    
+        <h2 style="margin-left: 1036px; margin-top: -80px;">Pen</h2>
+        <h1 style="margin-left: 1080px; margin-top: -53px; color: chocolate; font-weight:bold;">Gen</h1>
+
+        <div style="height: 60px; width: 4px; margin-top: -65px; margin-left: 1150px; background-color: chartreuse;"></div>
+
+        <div style="margin-top: -80px; margin-left: 1160px;">
+            <h5 >Fast</h5>
+            <h5 style="margin-top: -25px;">Reliable</h5>
+            <h5 style="margin-top: -25px;">Silent</h5>
+            <h5 style="margin-top: -25px;">Untrackable</h5>
+        </div>
+
+    </header>
+<hr>
+    <main>
+      <div id="navbar">
+        <button>HOME</button>
+        <button>SERVICES</button>
+        <button>ABOUT</button>
+        <button>TERMS & CONDITIONS</button>
+        <button>HELP</button>
+      </div> 
+ 
+       <div id="introduction">
+        
+        <div id="companydesc">
+       
+           <div id="before"> 
+         <div style="color:#c10000fd;text-align: center;font-size: 25px; font-weight:600; padding :5px;">Disclaimer</div>
+           </div>
+       <div style="text-align: center; font-weight: 600; color:#e9c600fa;">Please take your time to read this important article.</div>
+       <div>This software is developed PenGen Developers to help victims track their lost/stolen devices, facilitate parental control, reveal cheating partners etc.<div style="color:#ce0a03d6; font-weight:900; font-size:17px;">NOTE:</div>Using this software to conduct illegal activities is punishable by the law.We will not be responsible for any user misconduct.</div>
+        </div>
+
+           <div id="apiimg">
+            
+    <img src="help.jpg" height="90px" width="90px" id="icon" >
+  
+   </div>
+       <div id="leftcont">
+
+         <div style="margin-top:-5px;color:#d3d3d3dc; margin-left:130px; font-weight:800; font-size: 18px; text-decoration: underline;">Before starting the process:</div>
+    
+
+
+         
+<div id="before">
+   
+        
+        <ul>
+            <li>Your device should be connected to a stable network.</li>
+        </ul>
+        <ul>
+            <li>RTS may request some details related to the target devices.</li>
+        </ul>
+        <ul>
+            <li>Make sure your device has enough battery and storage.</li>
+        </ul>
+           <ul>
+            <li>You may be required to hire your best penetration machine.</li>
+        </ul>    
+         
+        <ul>
+            <li>Read and accept terms and conditions.</li>
+        </ul>
+
+
+        <div style="color:#f1d244f7;"> <pre><input type="checkbox" style="margin-left:25px;"required> Confirm you have read and accepted terms and conditions to continue.</pre></div>
+
+
+       </div>
+
+       <div style="margin-left:650px ; margin-top: -220px;color: coral;text-decoration: underline;">
+         <h3>NOTE: Works on.</h3>
+       </div>
+  <div style="margin-left: 620px; margin-top: -15px; gap: 3px;">
+         <img src="icons/mobile phone.jpg" id="mobile"><h4 style="margin-top: -30px; margin-left: 70px;">1. Mobile phone</h4>
+         <img src="icons/tablet.JPG" id="tablet"><h4 style="margin-top: -30px; margin-left: 75px;">2. Tablet</h4>
+         <img src="icons/lapy.jpg" id="laptop"><h4 style="margin-top: -30px; margin-left: 75px;">3. Laptop</h4>
+         <img src="icons/desktop.jpg" id="desktop"><h4 style="margin-top: -30px; margin-left: 75px;">4. Desktop</h4>
+         <img src="icons/cctv.jpg" id="desktop"><h4 style="margin-top: -30px; margin-left: 75px;">4. CCTV</h4>
+         <img src="icons/car.jpg" id="desktop"><h4 style="margin-top: -30px; margin-left: 75px; ">4. Car OS</h4>
+        </div>
+
+ 
+                <div style="margin-left: 210px; margin-top: -180px;">
+             <img src="penetration.jpg" height="150px" width="180px" class="a" >
+             
+        </div>
+              
+                <div style="margin-left: 20px; margin-top: -155px;">
+             <img src="pswd cracker.jfif" height="150px" width="180px" class="a">
+              
+        </div>
+                <div style="margin-left: 400px; margin-top: -150px;">
+             <img src="location/location1.jfif" height="150px" width="180px" class="a">
+              
+        </div>
+        <h5 style="color: darkorange; margin-top: -5px; margin-left: 70px;">(Pwsd sniffer)</h5>
+        <h5 style="color: darkorange; margin-top: -35px; margin-left: 260px;">(Anonymous)</h5>
+        <h5 style="color: darkorange; margin-top: -35px; margin-left: 460px;">(Precised)</h5>
+       </div>
+
+
+
+    <div id="part1">
+
+        <div id="cover">
+
+            <div style="color: #ee6b00; line-height: 1px;" id="task">
+                <br>
+                <h2 style="text-align: center;margin-top: 18px; font-weight: 800; color: rgb(255, 255, 255); font-family: 'Times New Roman', Times, serif; text-decoration: underline;" > Select your prefered RTS Service</h2>
+                <input type="checkbox" style="margin-left: 40px;" onclick="openOverlay()" id="pcCheckbox" style="height: 10px; width: 10px;  position: relative; left: 10px;  padding: 0%;background-color: #ee6b00; cursor: pointer;" ><h4 style="font-size: 16px; margin-top: -10px; margin-left: 60px; font-family: Georgia, 'Times New Roman', Times, serif;">Parental control</h4>
+                <input type="checkbox" style="margin-left: 40px;"><h4 style="font-size: 16px; margin-top: -10px; margin-left: 60px; font-family: Georgia, 'Times New Roman', Times, serif;">Track lost device</h4>
+                <input type="checkbox" style="margin-left: 40px;"><h4 style="font-size: 16px; margin-top: -10px; margin-left: 60px; font-family: Georgia, 'Times New Roman', Times, serif;">Home & workplace surveylance</h4>
+                <input type="checkbox" style="margin-left: 40px;"><h4 style="font-size: 16px; margin-top: -10px; margin-left: 60px; font-family: Georgia, 'Times New Roman', Times, serif;">Sync & extract data to your device</h4>
+                <input type="checkbox" style="margin-left: 40px;"><h4 style="font-size: 16px; margin-top: -10px; margin-left: 60px; font-family: Georgia, 'Times New Roman', Times, serif;">Trace vehicle movement</h4>
+            </div>
+            <div id="rts">
+<div id="pcwelcome" >
+    <img src="logo/logo5.JPG" id="welcomelogo">
+  <pre style="color: rgb(255, 255, 255); scale: 1.4; font-family: 'Times New Roman', Times, serif;  position: relative; top: -85px ; left: 232px;">
+     Welcome to the RTS Parental Control Service, where you can 
+     restrict your child’s internet access, sync their device for safety, 
+     and get real-time location  updates.
+    
+  </pre>
+  <div id="pcbtns">
+    <div id="pcbtnback" onclick="edit()">
+    <h3 style="font-size: 15px; text-align: center; position: relative; top: 5px; font-size: 20px; ">Back</h3>
+    </div>
+    <div style="height: 35px; width: 3px; background-color: #ffffff; margin-left: 348.5px; margin-top: -35px;"></div>
+    <div id="pcbtncontinue" onclick="continuebtn()">
+    <h3 style="font-size: 15px; text-align: center; position: relative; top: 5px; font-size: 20px; ">Continue</h3>
+    </div>
+  </div>
+</div>
+            </div>
+            
+        <div id="jaba">
+            
+         <div id="layer">
+            <div id="stepwrapper">
+            <div id="steps">
+                <h2>Step</h2>
+                <h2>1</h2>
+            </div>
+
+
+            <br>
+                        <div id="steps">
+                <h2>Step</h2>
+                <h2>2</h2>
+            </div>
+
+            <br>
+                        <div id="steps">
+                <h2>Step</h2>
+                <h2>3</h2>
+            </div>
+
+
+            <br>
+                        <div id="steps">
+                <h2>Step</h2>
+                <h2>4</h2>
+            </div>
+
+             <br>   
+            
+            <div id="steps">
+                <h2>Step</h2>
+                <h2>5</h2>
+            </div>
+
+
+            <br>
+                        <div id="steps">
+                <h2>Step</h2>
+                <h2>6</h2>
+            </div>
+            </div>
+
+            <div id="stepdesc">
+                
+                
+                <div style="height: 20px;width: 20px;border: solid; border-color: #f4f4f4;position: relative; top: 30px;left:25px; border-radius: 50%;">
+                    <div style="width: 17px; height: 17px; border: none;background-color: rgb(252, 252, 252); border-radius: 50%; margin-top: 1.4px;margin-left: 1.4px;"></div>
+                </div>
+                <br>
+                <div style="height: 35px;width: 8px;border: none; border-radius: 6px; background-color: #f4f4f4;position: relative; top: 25px;left: 33px;"></div>
+                <br>
+                <div style="height: 20px;width: 20px;border: solid; border-color: #f4f4f4;position: relative; top: 20px;left:25px; border-radius: 50%;">
+                    <div style="width: 17px; height: 17px; border: none;background-color: rgb(255, 255, 255); border-radius: 50%; margin-top: 1.4px;margin-left: 1.4px;"></div>
+                </div>
+                <br>
+                <div style="height: 35px; width: 8px;border: none; border-radius: 6px; background-color: #f4f4f4;position: relative; top: 15px;left: 33px;"></div>
+                <br>
+                                <div style="height: 20px;width: 20px;border: solid; border-color: #f4f4f4;position: relative; top: 15px;left:25px; border-radius: 50%;">
+                    <div style="width: 17px; height: 17px; border: none;background-color: rgba(187, 175, 9, 0); border-radius: 50%; margin-top: 1.4px;margin-left: 1.4px;"></div>
+                </div>
+                <br>
+                <div style="height: 35px;width: 8px;border: none; border-radius: 6px; background-color: #f4f4f4;position: relative; top: 10px;left: 33px;"></div>
+                <br>
+                                <div style="height: 20px;width: 20px;border: solid; border-color: #f4f4f4;position: relative; top: 10px;left:25px; border-radius: 50%;">
+                    <div style="width: 17px; height: 17px; border: none;background-color: rgba(187, 175, 9, 0); border-radius: 50%; margin-top: 1.4px;margin-left: 1.4px;"></div>
+                </div>
+                <br>
+                <div style="height: 35px;width: 8px;border: none; border-radius: 6px; background-color: #f4f4f4;position: relative; top: 5px;left: 33px;"></div>
+                <br>
+                                                <div style="height: 20px;width: 20px;border: solid; border-color: #f4f4f4;position: relative; left:25px; border-radius: 50%;">
+                    <div style="width: 17px; height: 17px; border: none;background-color: rgba(187, 175, 9, 0); border-radius: 50%; margin-top: 1.4px;margin-left: 1.4px;"></div>
+                </div>
+                <br>
+                <div style="height: 35px;width: 8px;border: none; border-radius: 6px; background-color: #f4f4f4;position: relative; left: 33px;"></div>
+                <br>
+                                                                <div style="height: 20px;width: 20px;border: solid; border-color: #f4f4f4;position: relative; left:25px; border-radius: 50%;">
+                    <div style="width: 17px; height: 17px; border: none;background-color: rgba(187, 175, 9, 0); border-radius: 50%; margin-top: 1.4px;margin-left: 1.4px;"></div>
+                </div>
+                
+<div id="stpdesc">
+
+
+<div style="height:80px ;width:auto;position: relative; border-radius: 18px;margin: 10px;box-shadow: -2px 2px 2px  rgba(252, 252, 252, 0.479);border: solid;border-width: 1px;border-color: #f5f5f55b;">
+    <div  style="width: 20px; height: 20px; border: solid; border-color: #fc710000; position: relative;
+    top: -10px; left: 425px;">
+               <img src="icons/mr vr.JPG" height="20px" width="20px" style="border-radius: 50%;
+          display:block;">
+</div>
+<h4 style="color: #ffffff; margin-left: 30px;margin-top: -15px;">Service specification</h4>
+<pre style="color: rgb(72, 247, 87); margin-top: -20px; margin-left: 30px;">To proceed, please specify the type of service you would 
+like to be served by the RTS Software.
+</pre>
+</div>
+
+
+
+
+
+<div style="height:80px ;width:auto;position: relative; border-radius: 18px;margin: 10px;box-shadow: -2px 2px 2px  rgba(252, 252, 252, 0.479);border: solid;border-width: 1px;border-color: #f5f5f55b;">
+    <div  style="width: 20px; height: 20px; border: solid; border-color: #fc710000; position: relative;
+    top: -10px; left: 425px;">
+               <img src="icons/mr vr.JPG" height="20px" width="20px" style="border-radius: 50%;
+          display:block;">
+</div>
+<h4 style="color: #ffffff; margin-left: 30px;margin-top: -15px;">Data feeding</h4>
+<pre style="color: rgb(72, 247, 87); margin-top: -20px; margin-left: 30px;">To proceed, please specify the type of service you would 
+like to be served by the RTS Software.
+</pre>
+</div>
+
+
+
+
+
+
+<div style="height:80px ;width:auto;position: relative; border-radius: 18px;margin: 10px;box-shadow: -2px 2px 2px  rgba(252, 252, 252, 0.479);border: solid;border-width: 1px;border-color: #f5f5f55b;">
+    <div  style="width: 20px; height: 20px; border: solid; border-color: #fc710000; position: relative;
+    top: -10px; left: 425px;">
+               <img src="icons/mr vr.JPG" height="20px" width="20px" style="border-radius: 50%;
+          display:none;">
+</div>
+<h4 style="color: #ffffff; margin-left: 30px;margin-top: -15px;">Machine category</h4>
+<pre style="color: rgb(253, 252, 173); margin-top: -20px; margin-left: 30px;">To proceed, please specify the type of service you would 
+like to be served by the RTS Software.
+</pre>
+</div>
+
+
+
+
+
+<div style="height:80px ;width:auto;position: relative; border-radius: 18px;margin: 10px;box-shadow: -2px 2px 2px  rgba(252, 252, 252, 0.479);border: solid;border-width: 1px;border-color: #f5f5f55b;">
+    <div  style="width: 20px; height: 20px; border: solid; border-color: #fc710000; position: relative;
+    top: -10px; left: 425px;">
+               <img src="icons/mr vr.JPG" height="20px" width="20px" style="border-radius: 50%;
+          display:none;">
+</div>
+<h4 style="color: #ffffff; margin-left: 30px;margin-top: -15px;">Storage customization</h4>
+<pre style="color: rgb(253, 252, 173); margin-top: -20px; margin-left: 30px;">To proceed, please specify the type of service you would 
+like to be served by the RTS Software.
+</pre>
+</div>
+
+
+
+
+
+<div style="height:80px ;width:auto;position: relative; border-radius: 18px;margin: 10px;box-shadow: -2px 2px 2px  rgba(252, 252, 252, 0.479);border: solid;border-width: 1px;border-color: #f5f5f55b;">
+    <div  style="width: 20px; height: 20px; border: solid; border-color: #fc710000; position: relative;
+    top: -10px; left: 425px;">
+               <img src="icons/mr vr.JPG" height="20px" width="20px" style="border-radius: 50%;
+          display:none;">
+</div>
+<h4 style="color: #ffffff; margin-left: 30px;margin-top: -15px;">Awareness, terms and conditions</h4>
+<pre style="color: rgb(253, 252, 173); margin-top: -20px; margin-left: 30px;">To proceed, please specify the type of service you would 
+like to be served by the RTS Software.
+</pre>
+</div>
+
+
+
+
+
+<div style="height:70px ;width:auto;position: relative; border-radius: 18px;margin: 10px;box-shadow: -2px 2px 2px  rgba(252, 252, 252, 0.479);border: solid;border-width: 1px;border-color: #f5f5f55b;">
+    <div  style="width: 20px; height: 20px; border: solid; border-color: #fc710000; position: relative;
+    top: -10px; left: 425px;">
+               <img src="icons/mr vr.JPG" height="20px" width="20px" style="border-radius: 50%;
+          display:none;">
+</div>
+<h4 style="color: #ffffff; margin-left: 30px;margin-top: -15px;">Explore RTS services</h4>
+<pre style="color:rgb(253, 252, 173); margin-top: -20px; margin-left: 30px;">To proceed, please specify the type of service you would 
+like to be served by the RTS Software.
+</pre>
+</div>
+
+</div>
+         
+
+
+
+
+            </div>
+
+
+         </div>   
+         
+
+
+         
+        
+        </div>
+
+        <div id="pcontolloverlay">
+
+        
+        <img src="background.jpg" id="pcontrol">
+
+        <div id="player">
+        <div id="intaccess">
+        <h3 style="color: #ffffff; font-weight: 600; text-align: center;">Regulate internet access</h3>
+
+        <div style="height: 455px; width: 245px; border: none; border-color: #dadada; border-width: 0.5px; border-radius: 12px; margin-left: 10px; margin-top: -15px; background-color: #7a71f821;box-shadow: 1px 1px 0.5px rgba(252, 252, 252, 0.479);">
+         <br>
+            <pre style="color: #dad8d8; font-size: 12px; margin-top: -12px;">
+ Control what your child sees online. 
+ Block harmful content and customize 
+ their internet access.
+
+            </pre>
+ <hr style="position: relative; top: -30px; background-color: #1b59b6;">
+
+            <div>
+        <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-30px ;">Device owner :</label>
+            <pre style="color: #dadada; font-size: 12px; margin-top: -15px;">
+                <select style="height: 16px;width:  90px; border-radius: 4px; color: #1b32ffce; text-align: center; font-weight: 600; border:  solid; font-size: 13px; border-color: #dadada; border-width: 1px; position: relative; top: -32px;"required >
+                    <option style="background-color: #c9c9c9a9;font-style: italic; font-family: Verdana, Geneva, Tahoma, sans-serif; ">--owner--</option>
+                    <option >Son</option>
+                    <option style="background-color: #c9c9c9a9;">Daughter</option>
+                    <option >Nephew</option>
+                    <option style="background-color: #c9c9c9a9;">Niece</option>
+                </select>
+        <pre style="color:  #c5c5ce; font-size: 11px; position: relative; top: -55px;">  The current physical device owner.</pre>               
+                <br>
+                <label style="color: #ffffff; font-size: 14px; position: relative; left: -95px; top: -105px;">Age:</label>
+                <select style="height: 16px;width:  90px; border-radius: 4px; color: #1b32ffce; text-align: center; font-weight: 600; border:  solid; font-size: 13px; border-color: #dadada; border-width: 1px; position: relative; left: -60px; top: -120px; "required >
+                    <option style="background-color: #c9c9c9a9;font-style: italic; font-family: Verdana, Geneva, Tahoma, sans-serif; ">5-17 yrs</option>
+                    <option >5 yrs</option>
+                    <option style="background-color: #c9c9c9a9;">6 yrs</option>
+                    <option >7 yrs</option>
+                    <option style="background-color: #c9c9c9a9;">8 yrs</option>
+                    <option >9 yrs</option>
+                    <option style="background-color: #c9c9c9a9;">10 yrs</option>
+                    <option >11 yrs</option>
+                    <option style="background-color: #c9c9c9a9;">12 yrs</option>
+                    <option >13 yrs</option>
+                    <option style="background-color: #c9c9c9a9;">14 yrs</option>                                        
+                    <option >15 yrs</option>
+                    <option style="background-color: #c9c9c9a9;">16 yrs</option>
+                    <option >16 yrs</option>                   
+                </select>
+       <pre style="color: #c5c5ce; font-size: 11px;position: relative;top: -140px;">  This service is specifically designed 
+  for victims aged 5 to 17 years.</pre> 
+      
+       
+                <br>
+                <label style="color: #ffffff; font-size: 14px; position: relative;left: -95px;top: -217px;">Email:</label>
+                <input type="email" id="actvemail"  onkeyup="reflectactvemail()" placeholder="daughter123@gmail.com" style="height: 14px; width: 170px; border-radius: 4px; border: none; font-weight: 600; color: #1b59b6; position: relative;top: -235px; left: -45px;" required>
+        <pre style="color:  #c5c5ce; font-size: 11px; position: relative; top: -253px;">  Use the Google account email active in 
+  the associated device.</pre>
+           
+               
+                <h3 style="color: #0aa71f; font-size: 14px; position: relative; top: -334px; left: 20px;">Give access permission</h3> 
+                <div style="height:47px; width: 140px; border-radius: 6px; border: solid; border-width: 1px; border-color: #1b59b6; position: relative; left: 20px; top: -374px;">              
+             <label style="position: relative; top: -10px; left: -78px; ">From :</label><input type="time" style="position: relative;left: -70px;top: -9px; height: 12px; width: 70px;" >
+
+             <label style="position: relative; top: -20px; left: -78px; ">To :</label><input type="time" style="position: relative;left: -57px;top: -18.5px; height: 12px; width: 70px;" >
+               </div>
+
+               <div style="position: relative; background-color: #1403ad70; color: #fcfcfc; left: 175px; top: -465px; height: 47px; width: 60px; text-align: center;  border-radius: 6px; border: solid; border-width: 1px; border-color: #1b59b6;">
+                   <pre style="font-size: 13.5px; font-weight: 1000; margin-top: -27px;">FULL
+TIME
+
+                   </pre>
+                    <input type="checkbox" style="position: relative; left: -113px; top: -63px; cursor: pointer;">
+                
+               </div>
+            </div>
+        <div style="  margin-top: -495px;  margin-left: 10px; height: 100px; width: 220px; border: solid; border-color: rgba(255, 248, 220, 0);">
+            <h5 style="color: #ffffff; margin-top: -5px; ">Specify appplications to restrict</h5>
+            <div style="scale: 0.85; position: relative; left: -10px; top: -7px;" >
+            <input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/chrome.png" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer;"><img src="restrict apk/edge.jfif" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer;"><img src="restrict apk/brave" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/tor.jfif" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/telegram.jfif" height="22px" width="22px" style="position: relative; top: -20px;">
+
+                        <input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/youtube" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer;"><img src="restrict apk/tictok" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/ig.jfif" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/facebook" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/x" height="22px" width="22px" style="position: relative; top: -20px;">
+
+            <input type="checkbox" style="position: relative; top: -25px; cursor: pointer; "><img src="restrict apk/whatsApp.jpg" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer;"><img src="restrict apk/phone.jfif" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer;"><img src="restrict apk/snapchat.jfif" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px; cursor: pointer;"><img src="restrict apk/capcut.jfif" height="21px" width="21px" style="position: relative; top: -20px;"><input type="checkbox" style="position: relative; top: -25px;  cursor: pointer;"><img src="restrict apk/spotify" height="22px" width="22px" style="position: relative; top: -20px;">
+            </div>
+
+            
+        </div> 
+                <div style=" margin-top: -8px; margin-left: 10px; height: 75px; width: 210px; border: solid; border-color: rgba(245, 0, 0, 0);">
+
+             <h5 style="color: #ffffff; margin-top: -15px; font-size: 12px;">Suggest your preference content</h5> 
+
+            <div style=" scale: 0.8; position: relative; top: -30px;  left: -10px; padding: 0px; height: 60px; width: 90px; border: solid; border-color: #0aa71f00;">
+            <input type="checkbox" style="cursor: pointer;" ><label style="color: #ffffffdc;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Education</label>  
+            <br>  
+            <input type="checkbox" style="cursor: pointer;" ><label style="color: #ffffffdc;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Medicene</label>
+            <br>   
+            <input type="checkbox" style="cursor: pointer;" ><label style="color: #ffffffdc; font-size: 15px; font-family: 'Times New Roman', Times, serif;"> creativity</label>   
+            <div>
+
+            <div style="  position: relative; top: -63px;  left: 90px;  padding: 0px; height: 60px; width: 80px; border: solid; border-color: #0aa71f00;">
+            <input type="checkbox" style="cursor: pointer;" ><label style="color: #ffffffdc;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Coding</label>
+            <br>
+            <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffffdc;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Music</label>
+            <br>
+            <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffffdc;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Sports</label> 
+            </div> 
+            
+            <div style="  position: relative; top: -129px;  left: 170px;  padding: 0px; height: 60px; width: 80px; border: solid; border-color: #0aa71f00;">
+            <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffffdc;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Reading</label> 
+            <br>    
+            <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffffdc; font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Nature</label> 
+            <br>   
+            <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffffdc;font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Culture</label> 
+            </div>
+
+       
+        </div> 
+         <button  id="intbtn" onclick=" openpcauthstep()" style="  position: relative; top: -125px; left: 80px; height: 14px;  font-size: 12px; color: #ffffffaf; padding: 0%; width:100px;  border-radius: 8px; border: solid; text-align: center; align-content: center; border-color: #00eb1fe8; border-width: 1px;">continue</button> 
+        </div>
+
+
+        <div style=" height: 490px;width: 1px;border: none;background-color: #ffffff;position: relative; top: -500px; left: 258px; box-shadow: 1px 1px 2px rgb(255, 255, 255);"></div>
+
+        <div id="syncchild">
+        <h3 style="color: #ffffff; font-weight: 600; text-align: center;">Sync my child device</h3>
+        <div style="height: 455px; width: 245px; border: none; border-color: #dadada; border-width: 0.5px; border-radius: 12px; margin-left: 10px; margin-top: -15px; background-color: #7a71f821;box-shadow: 1px 1px 0.5px rgba(252, 252, 252, 0.479);">
+          
+            <pre style="color: #dad8d8;">
+ Connect your child’s device to 
+ your own to responsibly monitor 
+ activity and help keep them safe.              
+ 
+            </pre>
+            
+
+     <hr style="position: relative; top: -35px; background-color: #1b59b6;">
+
+     <h5 style="color: #ffffff; text-align: center; margin-top: -40px;">Device configuration</h5>
+      <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-22px ;">Device IMEI No :</label>
+<input type="text" id="imei" name="imei"  inputmode="numeric" maxlength="14" oninput="this.value = this.value.replace(/[^0-9]/g, '') " placeholder="Enter IMEI"
+       style="height: 13px; color: #ff1e00; text-align: center; background-color: #d1caca; width: 105px; border: solid; border-color: #01941aa2; border-width: 1px; position: relative; top: -22px; left: 15px; font-size: 12px;">
+       <pre style="color: #c5cec5; margin-top: -20px; gap: 1px;">  Not sure of IMEI?<input type="checkbox" style="cursor: pointer;" ><label style="color: #ffffff;  font-size: 13px; font-family: 'Times New Roman', Times, serif; position: relative; top: -2px; left: -3px;"> Sniff by system</label> </pre> 
+       <br>
+      <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-30px ;">Active email :</label>
+<input type="email" id="actvemailsync"   onkeyup="reflectactvemail()"  placeholder="daughter123@gmail.com" 
+       style="height: 12px; color: #1224c5; text-align: center; background-color: #ffffff; width: 131px; border: solid; border-color: #d1d1d1; border-width: 1px; position: relative; top: -31px; left: 10px; font-size: 12px;" required >  
+        <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-25px ;">Active phone No: </label>
+<input inputmode="numeric" maxlength="13" oninput="this.value = this.value.replace(/[^0-9]/g, '') " type="tel" placeholder="+254123456789" style="height: 13px; width: 110px;  border: none; font-weight: 500; color: #1b59b6; position: relative;top: -25px; left: 10px; " required>  
+      <h5 style="color: #ffffff; text-align: center; margin-top: -22px;">Branch establishment</h5>
+       <pre style="color: #c5c5ce; font-size: 11px;position: relative;top: -23px;">  Specify where data branches originate 
+  so the system knows how to fetch and 
+  route data correctly.</pre> 
+
+              <div style=" scale: 0.9; line-height: 7px; position: relative;  top: -42px;  left: 10px;  padding: 0px; height: 75px; width: 110px; border: solid; border-color: #00ff2200;" >
+            <input type="radio" style="cursor: pointer;"  ><label style="color: #1ef002;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Social media</label> 
+            <br>    
+            <input type="radio" style="cursor: pointer;" ><label style="color: #1ef002; font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Messages</label> 
+            <br>   
+            <input type="radio" style="cursor: pointer;" ><label style="color: #1ef002;font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Voice calls</label> 
+            <br>   
+            <input type="radio" style="cursor: pointer;"><label style="color: #1ef002;font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Video calls</label> 
+            </div>
+
+            <div style="width: 2px; height: 60px; border: none; background-color: #ffffff; margin-left: 125px; margin-top: -114px;"></div>
+
+            <div style=" scale: 0.9; line-height: 7px; position: relative; top: -68px;  left: 130px;  padding: 0px; height: 75px; width: 100px; border: solid; border-color: #01ff2300;">
+            <input type="radio" style="cursor: pointer;" ><label style="color: #1ef002;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Emails</label> 
+            <br>    
+            <input type="radio" style="cursor: pointer;"><label style="color: #1ef002; font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Browsers</label> 
+            <br>   
+            <input type="radio" style="cursor: pointer;"><label style="color: #1ef002;font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Microphone</label> 
+            <br>   
+            <input type="radio" style="cursor: pointer;"><label style="color: #1ef002;font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Camera</label> 
+            </div>
+
+       <pre style="color: #c5c5ce; font-size: 11px;position: relative;top: -90px;">  Create a dedicated folder for storing 
+  large files like MP3,MP4,WAV,AIFF,RAW,
+  TIFF generated during process.</pre>
+       
+  <div style="margin-top: -70px;">
+   <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-30px ;">Folder Name :</label>
+<input type="text"   placeholder="eg. My son Docs" maxlength="15"
+       style="height: 12px; color: #1224c5; text-align: center; background-color: #ffffff; width: 131px; border: solid; border-color: #d1d1d1; border-width: 1px; position: relative; top: -31px; left: 10px; font-size: 12px;" required >  
+  </div> 
+
+<div style=" position: relative; top: -28px;">
+            <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; ">Sort Data By :</label>
+          
+                <select style="height: 15px; width: 120px; margin-left: 28px; font-size: 12px;border: none; text-align: center;"  required >
+                    <option style="background-color: #c9c9c9a9;font-style: italic; font-family: Verdana, Geneva, Tahoma, sans-serif; "><i>-- optional --</i></option>
+                    <option >A-Z</option>
+                    <option style="background-color:  #c9c9c9a9; " >File sze</option>
+                    <option >Date</option>
+                    <option style="background-color: #c9c9c9a9;">Branch</option>
+                </select>
+</div>
+
+
+
+        </div>
+
+               <pre style="color: #c5c5ce; font-size: 11px;position: relative;top: -105px; line-height: 10px;">    Provide the phone number and email 
+    where voice calls, messages and emails 
+    will be forwarded.</pre> 
+    
+    
+    <div style="margin-top: -85px; margin-left: 10px;">
+       <label style="color: #ffffff; font-size: 12px; position: relative; left: 10px; top:-30px ;">Phone number :</label>
+<input type="text"   placeholder="eg +2540123456789" maxlength="13"
+       style="height: 12px; color: #1224c5; background-color: #ffffff; width: 128px; border: solid; border-color: #d1d1d1; border-width: 1px; position: relative; top: -31px; left: 15px; font-size: 12px;" required >  
+  </div>
+
+  <div style="margin-top: 170px;">
+
+    <div style="margin-top: -168px; margin-left: 10px;">
+       <label style="color: #ffffff; font-size: 12px; position: relative; left: 10px; top:-30px ;">Email :</label>
+<input type="email"   placeholder="eg: father123@gmail.com" 
+       style="height: 12px; color: #1224c5; text-align: center; background-color: #ffffff; width: 176px; border: solid; border-color: #d1d1d1; border-width: 1px; position: relative; top: -31px; left: 15px; font-size: 12px;" required >  
+  </div>
+   <button  id="syncbtn" style="  position: relative; top: -28px; left: 80px; height: 14px;  font-size: 12px; color: #ffffffaf; padding: 0%; width:100px;  border-radius: 8px; border: solid; text-align: center; align-content: center; border-color: #00eb1fe8; border-width: 1px;">continue</button> 
+  
+   
+  </div>
+        </div> 
+
+
+        <div style="height: 490px;width: 1px;border: none;background-color: #ffffff;position: relative; top: -1505px; left: 555px;box-shadow: 1px 1px 2px rgb(255, 255, 255);"></div>
+
+
+
+        <div id="locatechild">
+        <h3 style="color: #dadada; font-weight: 600; text-align: center;">Locate my child</h3>
+        <div style="height: 455px; width: 245px; border: none; border-color: #dadada; border-width: 0.5px; border-radius: 12px; margin-left: 10px; margin-top: -15px; background-color: #7a71f821;box-shadow: 1px 1px 0.5px rgba(252, 252, 252, 0.479);">
+          
+            <pre style="color: #dadada;"> Stay connected with your child’s 
+ current location by receiving 
+ real-time location updates from 
+ their personal device.</pre>
+                                    
+<hr style="margin-top: -5px;">
+
+ <div style="margin-top: 45px;">
+     <h5 style="color: #ffffff; text-align: center; margin-top: -42px;">Device configuration</h5>
+      <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-22px ;">Device IMEI No :</label>
+<input type="text" id="imei" name="imei"  inputmode="numeric" maxlength="14" oninput="this.value = this.value.replace(/[^0-9]/g, '') " placeholder="Enter IMEI" 
+       style="height: 13px; color: #ffffff; text-align: center; background-color: #02047c93; width: 105px; border: solid; border-color: #d1d1d1; border-width: 1px; position: relative; top: -22px; left: 15px; font-size: 12px;">
+       <pre style="color: #c5c5ce; margin-top: -20px; gap: 1px;">  Not sure of IMEI?<input type="checkbox" style="cursor: pointer;" ><label style="color: #ffffff;  font-size: 13px; font-family: 'Times New Roman', Times, serif; position: relative; top: -2px; left: -3px;"> Sniff by system</label> </pre> 
+       <br>
+      <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-33px ;">Operational email :</label>
+<input type="email"  placeholder="daughter123@gmail.com" 
+       style="height: 12px; color: #1224c5; text-align: center; background-color: #ffffff; width: 180px; border: solid; border-color: #d1d1d1; border-width: 1px; position: relative; top: -34px; left: 30px; font-size: 12px;" required >  
+       <br>
+        <label style="color: #ffffff; font-size: 14px; position: relative; left: 10px; top:-32px ;">Operational phone No: </label>
+<input inputmode="numeric" maxlength="13" oninput="this.value = this.value.replace(/[^0-9]/g, '') " type="tel" placeholder="+254123456789" style="height: 13px; width: 130px;  border: none; font-weight: 500; color: #1b59b6; position: relative;top: -33px; left: 30px; " required>      
+ </div>
+<h5 style="color: #ffffff; text-align: center; margin-top: -30px;">Location configuration</h5>       
+<div id="gprs">
+<pre style="color: #ffffff; font-weight: 500; line-height: 12.5px; position: relative; top: 5px; font-family: 'Times New Roman', Times, serif; font-size: 13px;">   Enable GPRS for cell tower triangu-
+   lation to improve location accuracy</pre>
+   <h5 style="position: relative; left: 20px; top: -10px; color: #faf8f8;">Allow access</h5>
+
+
+   
+   <div id="gpr">
+    
+
+<div onclick="opengpof()" id="gpof" >
+  <botton >
+    <div id="l"></div ><div id="r"></div>
+  </botton>
+  
+</div>
+
+<div onclick="closegpon()" id="gpon">
+    <botton > 
+    <div id="lon"></div ><div id="ron"></div>
+  </botton>
+</div>
+ 
+</div> 
+
+<div id="gpdis" style="display: block; position: relative; left: 30px;  top: -60px; "><pre style="color: #d3d3d3;">GPRS off</pre></div>
+<div id="gpen" style="display: none; position: relative; left: 30px;  top: -60px; "><pre style="color: #65ff57;">GPRS on</pre></div>
+</div>  
+
+
+<h5 style="color: #ffffff; text-align: center; margin-top: -15px;">Location Details Preferences</h5> 
+
+ <label style="color: #2dc000; font-size: 14px; position: relative; left: 10px; top:-20px ;">Location Accuracy</label>
+
+ <div style=" scale: 0.9; line-height: 8px; position: relative; top: -29px;  left: 80px;  padding: 0px; height: 40px; width: 160px; border: solid; border-color: #08e02500;">
+            <input type="radio" style="cursor: pointer;" ><label style="color: #f07502;  font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Approximate location</label> 
+            <br>    
+            <input type="radio" style="cursor: pointer;"><label style="color: #f07502; font-size: 15px; font-family: 'Times New Roman', Times, serif;"> Precise location</label> 
+            <br>  
+ </div> 
+            <pre style="color: #dadada;margin-top: -37px; line-height: 7p9;"> Choose how location information 
+ will be displayed.</pre>
+
+ <div style="  color: #ffffff; scale: 0.9; line-height: 8px; position: relative; top: -15px;  left: -5px;  padding: 0px; height: 40px; width: 250px; border: solid; border-color: #00e71f00;">
+    <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffff;  font-size: 16px; font-family: 'Times New Roman', Times, serif;"> Pinpoint on map</label> 
+    <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffff;  font-size: 16px; font-family: 'Times New Roman', Times, serif;"> Distance</label> 
+    <br>
+    <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffff;  font-size: 16px; font-family: 'Times New Roman', Times, serif;"> Street address</label> 
+    <input type="checkbox" style="cursor: pointer;"><label style="color: #ffffff;  font-size: 16px; font-family: 'Times New Roman', Times, serif;"> GPS coordinates</label> 
+ </div>
+ 
+  <button  id="lctchldbtn" onclick="openauthstep()" style="  position: relative; top: -18px; left: 80px; height: 14px;  font-size: 12px; color: #ffffffaf; padding: 0%; width:100px;  border-radius: 8px; border: solid; text-align: center; align-content: center; border-color: #00eb1fe8; border-width: 1px;">continue</button> 
+        </div>
+        </div>
+        </div>
+        </div>
+        
+    </div>
+      
+
+
+
+</div>
+
+
+ 
+</div>
+</div>
+<div id="authstep">
+<div id="authbg">
+<img src="black validation.jpg" id="vldlogo">
+<span style="position: relative; top: -30px; left: 305px; color: rgb(255, 255, 255); font-size: 40px; line-height: 40px;font-family: 'Times New Roman', Times, serif;">Authentification</span>
+<span style="position: relative; font-style: italic; top: -5px; left: 40px;  text-align: center; color: rgb(221, 220, 220); font-size: 25px; line-height: 40px;font-family: 'Times New Roman', Times, serif;">Validate your relationship </span>
+<div id="paro">
+
+<div>
+  <div style="position: relative; top: 10px; left: 40px;">
+<lable style="font-size: 19px; font-weight: 600; color: rgb(255, 255, 255);">Full Name:</lable><input type="text" style=" position: relative; text-align: center; left: 20px; background-color: rgba(0, 4, 65, 0.719); border: solid; border-radius: 4px; border-width: 1px; border-color: rgb(255, 255, 255); color: rgb(241, 241, 241); height: 17px; width: 350px; font-weight: 600; font-size: 17px;" oninput="this.value = this.value.replace(/[^a-zA-Z\s]/g, '')" placeholder="Enter your official name" required>
+
+</div>
+<div style="position: relative; top: 5px; left: 20px; color: rgb(230, 227, 227); font-size: 14px; font-weight: 600;">
+<pre >The name provided must be your official name as it appears on your 
+national identity document. Please do not use nicknames.</pre>
+</div>
+  <div style="position: relative; top: 5px; left: 40px;" >
+<lable style="font-size: 19px; font-weight: 600; color: rgb(255, 255, 255);">Relationship :</lable><select style=" position: relative; text-align: center; left: 5px; background-color: rgba(0, 4, 65, 0.719); border: solid; border-radius: 4px; border-width: 1px; border-color: rgb(255, 255, 255); color: rgb(241, 241, 241); height: 20px; width: 350px; font-weight: 600; font-size: 17px;" required >
+  <option style="color: rgb(255, 255, 255); background-color: rgba(29, 199, 230, 0.856);">Biological parent</option>
+  <option style="color: rgb(255, 255, 255); background-color: rgba(37, 154, 175, 0.856);">Grandparents</option>
+  <option style="color: rgb(255, 255, 255); background-color: rgba(29, 199, 230, 0.856);">Aunt</option>
+  <option style="color: rgb(255, 255, 255); background-color: rgba(37, 154, 175, 0.856);">Uncle</option>
+  <option style="color: rgb(255, 255, 255); background-color: rgba(29, 199, 230, 0.856);">Sibling</option>
+</select>
+ </div> 
+
+<div id="uploadpssprtphto">
+  <h4 style="line-height: 5px; margin-top: 8px; text-align: center; color: rgb(22, 48, 197);">Upload a clear passport photo</h4>
+  <pre style="font-size: 16px; margin-top: -10px; margin-left: 10px;color: rgb(14, 0, 95);">Only jpg,png and size above 2MB.A white 
+background is recomended. Click here &LongRightArrow;</pre>
+
+<div style="position: relative; left: 365px; top: -72px;">
+ <form id="uploadForm" >
+
+  <!-- FILE INPUT (HIDDEN) -->
+  <input type="file" id="fileInput" name="image" accept="image/jpeg,image/png" required >
+
+  <!-- IMAGE BUTTON -->
+  <label for="fileInput" style="display: inline-block;  " required>
+    <img src="download/my upld.jpg"
+         height="67"
+         width="80"
+         style="cursor: pointer;
+        " >
+         
+  </label>
+
+  <div id="cvr">
+
+  </div>
+</form>
+<div style="position: relative; top: 2px; left: -395px; color: rgb(230, 227, 227); font-size: 14px; font-weight: 600;">
+<pre >Please provide your active phone number. All calls and messages 
+will be forwarded to this number.</pre>
+<div style="position: relative; top: -5px; left: 15px;">
+<lable style="font-size: 19px; font-weight: 600; color: rgb(255, 255, 255);">Active phone No:</lable><input type="text" style=" position: relative; text-align: center; left: 15px; background-color: rgba(0, 4, 65, 0.719); border: solid; border-radius: 4px; border-width: 1px; border-color: rgb(255, 255, 255); color: rgb(241, 241, 241); height: 17px; width: 303px; font-weight: 600; font-size: 17px; "maxlength="13"  oninput="this.value = this.value.replace(/[^0-9\s]/g, '')"   required>
+</div>
+</div>
+
+<div style="position: relative; top: -10px; left: -395px; color: rgb(230, 227, 227); font-size: 14px; font-weight: 600;">
+<pre >Please provide an active email address. All messages will be 
+forwarded to this email.</pre>
+<div style="position: relative; top: -10px; left: 15px;">
+<lable style="font-size: 19px; font-weight: 600; color: rgb(255, 255, 255);">Active email:</lable><input id="dstnemail"  onkeyup="reflectdestemail()"   style=" position: relative; text-align: center; left: 15px; background-color: rgba(0, 4, 65, 0.719); border: solid; border-radius: 4px; border-width: 1px; border-color: rgb(255, 255, 255); color: rgb(241, 241, 241); height: 17px; width: 333px; font-weight: 600; font-size: 17px; "    required>
+</div>
+</div>
+<div style="position: relative; top: -25px; left: -355px; color: rgb(230, 227, 227); font-size: 14px; font-weight: 600;">
+<pre ><input type="checkbox" style="content:✓" required> Please confirm that all the information you provided 
+ above is correct.</pre>
+</div>
+
+
+<div id="intaccessvldt" onclick="handleRefresh()">Validate</div>
+</div>
+</div>
+  
+
+</div>
+
+</div>
+</div>
+
+
+<div id="prtyA">
+  <h3 style="text-align: center; color: rgb(255, 255, 255);position:relative; top: -10px;">Backgrouond Information</h3>
+
+    <div style="position: relative; top: -25px; left: 10px; line-height: 13px; color: rgb(230, 227, 227); font-size: 14px; font-weight: 600;">
+<pre >All new direct messages from this source email 
+will be automatically forwarded whenever an 
+internet connection is available.</pre>
+</div>
+ <div style="position: relative; top: -30px; left: 15px;">
+<lable style=" position: relative; top: -5px; font-size: 19px; font-weight: 600; color: rgb(255, 255, 255);">Source email:</lable><input   id="Show_actvemail"   style=" position: relative; text-align: center; left: 15px; background-color: rgba(0, 4, 65, 0.719); border: solid; border-radius: 4px; border-width: 1px; border-color: rgb(255, 255, 255); color: rgb(241, 241, 241); height: 17px; width: 300px; font-weight: 600; font-size: 17px; " readonly >
+</div>
+
+    <div style="position: relative; top: -40px; left: 25px; line-height: 13px; color: rgb(230, 227, 227); font-size: 14px; font-weight: 600;">
+<pre >Incase of any delay when opening the latest 
+emails, please refresh the page to receive 
+updates.</pre>
+</div>
+ <div style="position: relative; top: -45px; left: 15px;">
+<lable style=" position: relative; top: -5px; font-size: 19px; font-weight: 600; color: rgb(255, 255, 255);">Destination email:</lable><input   id="Show_dstnemail"  style=" position: relative; text-align: center; left: 15px; background-color: rgba(0, 4, 65, 0.719); border: solid; border-radius: 4px; border-width: 1px; border-color: rgb(255, 255, 255); color: rgb(241, 241, 241); height: 17px; width: 300px; font-weight: 600; font-size: 17px; " readonly >
+</div>
+<div style="position: relative; top: -55px;">
+<lable style=" position: relative; top: 20px; left: 18px; font-size: 19px; font-weight: 600; color: rgb(255, 255, 255);">Update information after every:-</lable>
+<h5 style="color: #dfdfdffd; position: relative; left: 200px; top: -5px;"><input type="radio" name="update_time" > Automatic</h5>
+<h5 style="color: #dfdfdffd; position: relative; left: 200px; top: -29px;"><input type="radio" name="update_time"> 24 Hours</h5>
+<h5 style="color: #dfdfdffd; position: relative; left: 200px; top: -53px;"><input type="radio" name="update_time"> 1 Week</h5>
+<h5 style="color: #dfdfdffd; position: relative; left: 200px; top: -76px;"><input type="radio" name="update_time" > 1 Month</h5>
+</div>
+
+
+<div style="position: relative; top: -135px; ">
+    <lable style=" position: relative; top: -20px; left: 18px; font-size: 19px; font-weight: 600; color: rgb(255, 255, 255); ">Serial number.</lable>
+    <br>
+    
+    
+    <input id="Show_fldname" placeholder="**********" readonly>
+        <div style="position: relative; top: -33px; left: 15px; line-height: 13px; color: rgb(230, 227, 227); font-size: 14px; font-weight: 600;">
+<pre >This password provides access to the your rts 
+folder. Anyone with it can open the folder. 
+Keep it private for data.</pre>
+</div>
+
+<div style="height: 120px;width:200px ; background-color: aliceblue;       font-family: Arial, sans-serif; font-size: 25px;
+      padding: 20px;">
+  <div id="code"></div>
+  <div style="background-color: rgb(124, 243, 5);margin-top: 50px;" onclick="handleRefresh()">Refresh</div>
+</div>
+</div>
+
+
+    </main>
+<img src="folder icon/dark fld.jpg" height="25px" width="25px" style="position: relative; top: -15px;">
+    <footer>
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+        
+        
+        <div>
+  <div >
+    <div id="code"></div>
+  
+  </div>
+
+  <script>
+    // Serial number settings
+    const CODE_LENGTH = 10;
+    const EXPIRY_TIME = 0 * 60 * 1000; // 45 minutes in milliseconds
+
+    function generateCode() {
+      const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+      let result = "";
+
+      for (let i = 0; i < CODE_LENGTH; i++) {
+        result += chars.charAt(Math.floor(Math.random() * chars.length));
+      }
+
+      return result;
+    }
+
+    function handleRefresh() {
+      const storedCode = localStorage.getItem("verificationCode");
+      const storedTime = localStorage.getItem("verificationTime");
+      const now = Date.now();
+
+      if (storedCode && storedTime && (now - storedTime) < EXPIRY_TIME) {
+        document.getElementById("code").textContent = storedCode;
+      } else {
+        const newCode = generateCode();
+        localStorage.setItem("verificationCode", newCode);
+        localStorage.setItem("verificationTime", now);
+        document.getElementById("code").textContent = newCode;
+      }
+    }
+
+    // Load code on page load
+    handleRefresh();
+  </script>
+
+
+
+
+
+</div>
+        
+    </footer>
+
+</body>
+
+<script>
+  const pcwelcome = document.getElementById("pcwelcome");
+  const pcontrolOverlay = document.getElementById("pcontolloverlay");
+  const pcCheckbox = document.getElementById("pcCheckbox");
+  const gpof = document.getElementById("gpof");
+  const gpon = document.getElementById("gpon");
+  const gpen = document.getElementById("gpen");
+  const gpdis = document.getElementById("gpdis");
+  const actvemail = document . getElementById("actvemail");
+  const actvemailsync = document . getElementById("actvemailsync");
+  const pcauthstep = document . getElementById("authstep");
+  const dstnemail = document . getElementById("dstnemail");
+
+
+
+
+  function openOverlay() {
+    pcwelcome.style.display = "block";
+  }
+
+  function continuebtn() {
+    pcwelcome.style.display = "none";
+    pcontrolOverlay.style.display = "block";
+    
+  }
+
+  function edit() {
+    // hide overlays
+    pcontrolOverlay.style.display = "none";
+    pcwelcome.style.display = "none";
+    
+ 
+
+    // ✅ untick checkbox
+    pcCheckbox.checked = false;
+  }
+
+
+
+
+    function opengpof() {
+    gpof.style.display = "none";
+    gpon.style.display = "block";
+    gpen .style. display =  "block";
+    gpdis .style. display =  "none";
+  }
+
+
+    function closegpon() {
+    gpof.style.display = "block";
+    gpon.style.display = "none";
+    gpen .style. display =  "none";
+    gpdis .style. display =  "block";
+  }
+
+  function openpcauthstep(){
+                        
+                        pcauthstep.style.display ="block";
+                        pcontrolOverlay.style.display =  "none";
+
+  }
+  
+  
+    
+
+   document.getElementById("age").addEventListener("input", function () {
+   this.value = this.value.replace(/\D/g, ""); // \D = non-digit             
+   });               
+                  
+
+   // reflecting emails
+
+  function reflectactvemail() {
+        document.getElementById("Show_actvemail").value =
+     
+    document.getElementById("actvemail").value;
+
+
+dstnemail
+       
+      
+  }
+
+  function reflectdestemail() {
+        document.getElementById("Show_dstnemail").value =
+     
+    document.getElementById("dstnemail").value;
+
+
+
+       
+      
+  }
+
+
+
+</script>
+
+</html>
+           
+
+
